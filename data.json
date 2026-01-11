@@ -1,0 +1,12 @@
+{
+  "appName": "Fintransact",
+  "stats": {
+    "revenue": "$12,450,000,000",
+    "users": "1,042,000"
+  },
+  "projects": [
+    {"id": 1, "name": "ATM machines", "status": "Active"},
+    {"id": 2, "name": "POS Terminals", "status": "Pending"},
+    {"id": 3, "name": "API Integration", "status": "Completed"}
+  ]
+}
